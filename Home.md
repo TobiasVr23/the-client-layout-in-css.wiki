@@ -41,7 +41,7 @@ Deze was niet al te ingewikkeld, simpelweg de "." op de juiste plek erbij zetten
 ![image](https://user-images.githubusercontent.com/112855854/194825487-c7afd9e5-aaf4-4743-9233-6a3156f38ba3.png)
 ![Schermopname (18)](https://user-images.githubusercontent.com/112855854/194826600-7ed25114-5402-4540-ba43-aa85deb8c826.png)
 Bij deze had ik erg veel moeite, uiteindelijk na vele keren de code opnieuw schrijven en steeds dezelfde fout krijgen had ik hem eindelijk goed.
-Ik moest de nav en de header in dezelfde plek zetten in de html, en ik maakte steeds de fout dat ik hem in grid-area op de zelfde plek zette waardoor het niet werkte. Ben erg tevreden dat deze nog gelukt was.
+Ik moest de header in dezelfde grid-area naam zetten als nav, en ik maakte steeds de fout dat ik hem in de grid-template-area op de zelfde plek zette waardoor het niet werkte. Ben erg tevreden dat deze nog gelukt was.
 
 ![image](https://user-images.githubusercontent.com/112855854/194825515-dbadc441-59b7-4cb7-9dbf-1a850bbb9200.png)
 ![Schermopname (19)](https://user-images.githubusercontent.com/112855854/194826621-cd0f44b5-8388-45c7-b61b-0ed50772e79b.png)
